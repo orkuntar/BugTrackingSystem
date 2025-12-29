@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\BugTrackingSystem.API.props" />
+</Project>

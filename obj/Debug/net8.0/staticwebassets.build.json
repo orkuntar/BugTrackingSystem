@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "t744oUcEEl3cX9idQSVoidPVlJyudat7nKNZcVvlRz4=",
+  "Source": "BugTrackingSystem.API",
+  "BasePath": "_content/BugTrackingSystem.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
